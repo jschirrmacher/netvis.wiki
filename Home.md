@@ -19,7 +19,7 @@ Features:
 - Programmable zoom (e.g. for screen buttons)
 - Written completely in ES6
 
-## [Usage](Usage.md)
-## [ChangeLog](ChangeLog.md)
-## [How to contribute](Contribute.md)
-## [History of NetVis](History.md)
+## [Usage](Usage)
+## [ChangeLog](ChangeLog)
+## [How to contribute](Contribute)
+## [History of NetVis](History)
