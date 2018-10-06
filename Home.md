@@ -1,1 +1,25 @@
-Welcome to the netvis wiki!
+# Welcome to the NetVis wiki!
+
+This package visualizes network dependencies.
+
+[![Screenshot - click to see it in action](https://jschirrmacher.github.io/netvis/example/netvis.png)](https://jschirrmacher.github.io/netvis/example/)
+[Click here to see it live](https://jschirrmacher.github.io/netvis/example/)
+
+It uses the famous https://d3js.org/ library's force diagram and adds a couple of
+functions to make it ease to use it with json formatted data, which might be
+static (from a simple file) or could be created dynamically by a server program.
+
+Features:
+
+- Can show different types of nodes: circle or rectangle
+- Optimized for large networks by letting the user click on the nodes to hide or show the connections of the node
+- Can create new or delete existing nodes and connections with event handlers for easy backend attachment
+- Can show node details on demand
+- Draggable and zoomable canvas, draggable nodes
+- Programmable zoom (e.g. for screen buttons)
+- Written completely in ES6
+
+## [Usage](Usage.md)
+## [ChangeLog](ChangeLog.md)
+## [How to contribute](Contribute.md)
+## [History of NetVis](History.md)
