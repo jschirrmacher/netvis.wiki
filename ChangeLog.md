@@ -1,5 +1,9 @@
 # ChangeLog
 
+## V5.1
+- Can read YAML files instead of JSON which simplifies maintaining static data (like in the example)
+- Can read YAML or JSON files inside a folder.
+
 ## V5.0
 - Breaking change: Rolled up to only one bundle.js (74KB) instead of separate JavaScript files
 - Use of d3.js v5.7
