@@ -23,10 +23,7 @@ All you need else is an initialization call:
 It reads data from the URL given as the first parameter and displays the network
 in the svg referenced by the selector defined by the second parameter.
 
-You can find a simple example in the file `example/netvis.html` in this package. It uses a
-stylesheet `example/netvis.css` which was compiled via https://sass-lang.com/ from `example/netvis.scss`.
-I like Sass very much because it helps using DRY principles, but you are free to use
-another tool for that or to write css by yourself.
+You can find a simple example in the repository [netvis-server](https://jschirrmacher.github.io/netvis-server/).
 
 ## Stucture of network data
 
@@ -83,7 +80,7 @@ There are some optional attributes in a node:
 - `fontSize` - a relative size for the text (1 as the default)
 - `className` - a css class to style nodes
 
-You find a more complete example in the file `example/data.json`.
+You find a more complete example in the [netvis-server](https://jschirrmacher.github.io/netvis-server/) respository.
 
 ## Handlers
 
