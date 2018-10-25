@@ -1,8 +1,10 @@
 # ChangeLog
 
+## V5.2
+- New possible handler `prepare` to prepare data after loading
+
 ## V5.1
-- Can read YAML files instead of JSON which simplifies maintaining static data (like in the example)
-- Can read YAML or JSON files inside a folder.
+- Moved example to a [separate project](https://jschirrmacher.github.io/netvis-server/)
 
 ## V5.0
 - Breaking change: Rolled up to only one bundle.js (74KB) instead of separate JavaScript files
