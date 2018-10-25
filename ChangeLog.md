@@ -4,7 +4,7 @@
 - New possible handler `prepare` to prepare data after loading
 
 ## V5.1
-- Moved example to a [separate project](https://jschirrmacher.github.io/netvis-server/)
+- Moved example to a [separate project](https://jschirrmacher.github.io/netvis-server/) to make the code base smaller and free of data which is only for demo purposes
 
 ## V5.0
 - Breaking change: Rolled up to only one bundle.js (74KB) instead of separate JavaScript files
