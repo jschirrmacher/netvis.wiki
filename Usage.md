@@ -27,17 +27,7 @@ You can find a simple example in the repository [netvis-server](https://jschirrm
 
 ## Stucture of network data
 
-The data which is displayed, needs to be JSON encoded and must contain two parts,
-`nodes` and `texts` on the top level:
-
-```json
-{
-    "nodes": [],
-    "texts": []
-}
-```
-
-Nodes is a list of nodes to display, and texts a list of textual representations of connection types.
+The data which is displayed, needs to be JSON encoded and should contain only a `nodes` element on the top level. Nodes is a list of nodes to display, and texts a list of textual representations of connection types.
 
 Each node therefore has an ID, which can be referenced in other nodes:
 
@@ -68,7 +58,7 @@ There are some optional attributes in a node:
 - `keepVisible` - this attribute, when set `true`, keeps the node visible
   and it can't be closed by the user. By making important nodes (the root
   of the network for example) always visible, the user cannot by
-  inadvertenty close all nodes in the network.
+  inadvertently close all nodes in the network.
 - `connectable` - when set `true`, a button is shown when the user clicks
   a node, allowing to create a new node connected to the current one. See the
   chapter "Handlers" to learn what you should do to make that persistent.
@@ -91,6 +81,7 @@ does an action which requires the network to be changed permanently.
 These are the possible events:
 
 - `initialized` - Is called when the diagram is initialized
+- `prepare` - Is called after data is loaded. It gets this data as parameter and should return data in the same form, but it can modify the data, for example make some of the nodes visible.
 - `nameRequired` - The user is required to enter or select a node name. This
   event is sent, if a new connection is to be created. The handler should
   open a dialog and return a Promise which receives the entered node name.
@@ -108,7 +99,7 @@ These are the possible events:
   It should return a promise which resolves, when the details dialog is
   closed by the user and should be hidden.
 
-Normally, an application should store data in a database or a file
+Normally, an application should store data in a database or the file
 system, when `newNode`, `nodeRemoved` or `newLink` events arrive.
 
 If the handlers aren't defined, simply nothing happens.
@@ -136,7 +127,7 @@ When executing the `showDetails` command, an event handler with the same name is
 display detail information about the selected node. If you use a dialog form to let the user change this information,
 you can change the node's representation by resolving to this changed information.
 
-A typical implemention could be like this:
+A typical implementation could be like this:
 
 ```javascript
 function showDetails(data, form) {
