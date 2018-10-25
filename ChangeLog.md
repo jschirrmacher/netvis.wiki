@@ -1,7 +1,7 @@
 # ChangeLog
 
 ## V5.2
-- New possible handler `prepare` to prepare data after loading
+- New optional `prepare` handler to prepare data after loading
 
 ## V5.1
 - Moved example to a [separate project](https://jschirrmacher.github.io/netvis-server/) to make the code base smaller and free of data which is only for demo purposes
