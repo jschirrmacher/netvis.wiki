@@ -27,7 +27,7 @@ You can find a simple example in the repository [netvis-server](https://jschirrm
 
 ## Stucture of network data
 
-The data which is displayed, needs to be JSON encoded and should contain only a `nodes` element on the top level. Nodes is a list of nodes to display, and texts a list of textual representations of connection types.
+The data which is displayed, needs to be JSON encoded and should contain only a `nodes` element on the top level. Nodes is a list of nodes to display.
 
 Each node therefore has an ID, which can be referenced in other nodes:
 
