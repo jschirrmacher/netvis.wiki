@@ -1,5 +1,10 @@
 # ChangeLog
 
+## V5.3
+- Network constructor now accepts an `options` structure as a single parameter. Separate parameters are deprecated now and leave an information in the console.
+- Calculation of node distances works with bi-directional links
+- Removed language specific text handling - this can be and should be done outside of this library
+
 ## V5.2
 - New optional `prepare` handler to prepare data after loading
 
