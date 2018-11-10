@@ -23,10 +23,10 @@ All you need else is an initialization call:
 </script>
 ```
 
-It reads data from the URL given as the first parameter and displays the network
-in the svg referenced by the selector defined by the second parameter.
+It reads data from the URL given as `dataUrl` parameter and displays the network
+in the svg referenced by the selector defined by `domSelector` parameter.
 
-You can find a simple example in the repository [netvis-server](https://jschirrmacher.github.io/netvis-server/).
+You can find an example in the repository [netvis-server](https://jschirrmacher.github.io/netvis-server/).
 
 ## Structure of network data
 
