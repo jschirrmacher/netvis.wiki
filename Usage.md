@@ -16,7 +16,10 @@ All you need else is an initialization call:
 
 ```html
 <script>
-  new Network('data.json', '#root')
+  new Network({
+    dataUrl: 'data.json',
+    domSelector: '#root'
+  })
 </script>
 ```
 
@@ -25,7 +28,7 @@ in the svg referenced by the selector defined by the second parameter.
 
 You can find a simple example in the repository [netvis-server](https://jschirrmacher.github.io/netvis-server/).
 
-## Stucture of network data
+## Structure of network data
 
 The data which is displayed, needs to be JSON encoded and should contain only a `nodes` element on the top level. Nodes is a list of nodes to display.
 
@@ -72,9 +75,17 @@ There are some optional attributes in a node:
 
 You find a more complete example in the [netvis-server](https://jschirrmacher.github.io/netvis-server/) respository.
 
+## Options of Network constructor
+
+- *dataUrl* - URL to fetch data from
+- *domSelector* - CSS selector to find DOM element to put the diagram to, should be an SVG
+- *handlers* - Event handlers (see separate chapter below)
+- *nodeRenderer* - A class which handles rendering of nodes. If not specified, a standard implementation takes place
+- *maxLevel* - A maximum level for calculating distances
+
 ## Handlers
 
-When calling `new Network()` (see above), there is an optional third parameter,
+When calling `new Network()` (see above), there is an optional option `handlers`,
 which is an object containing event handlers which are called, if the user
 does an action which requires the network to be changed permanently.
 
@@ -111,6 +122,7 @@ Available functions are currently:
 - `openNode(node)` - shows the node's connections.
 - `closeNode(node)` - hides the connections of the node, leaving these, which are
   explicitly shown by other opened nodes.
+- `toggle(node)` - opens or closes a node, depending on its current state.
 - `newConnection(node)` - create a new connection to the given node after asking the user about the name
   for the new node. If the new node doesn't yet exist, it is created. In both cases, a connection from the
   given node to the created or referenced node is created.
@@ -120,7 +132,10 @@ Available functions are currently:
   gets this detail data as a paramter.
 - `showNodes(node, type)` - Makes all nodes visible which are connected to the current node
   via links of the given type.
-
+- `updateNode(node)` - updates the view for a node
+- `scaleToNode(node)` - brings the node into view and scales the diagram to factor 1
+- `update()` - updates the whole diagram
+- `scale(factor)` - scales the diagram to the given factor
 
 ## Changing nodes
 
