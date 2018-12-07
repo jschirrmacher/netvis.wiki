@@ -172,4 +172,27 @@ You can add zoom buttons like in the following example:
     </div>
 </div>
 ```
-The intermediate `<div>` is needed to position the buttons in the vertical center.
+The intermediate `<div>` is needed to position the buttons in the vertical center. You need a suitable font for that like 'Glyphicons Halflings' from https://www.glyphicons.com/ but it is possible to use other symbols as well, if you replace the entities.
+
+A possible scss for these zoom buttons would be
+```css
+.zoom {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  font: 20px 'Glyphicons Halflings';
+
+  > div {
+    margin-top: -100%;
+
+    > * {
+      cursor: pointer;
+      background: white;
+      padding: 5px 6.5px;
+      border-radius: 50%;
+      border: 1px solid #ccc;
+      margin: 10px 0;
+    }
+  }
+}
+```
