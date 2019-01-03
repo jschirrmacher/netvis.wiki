@@ -1,5 +1,10 @@
 # ChangeLog
 
+## V6.0 (Currently in Alpha - use branch to test)
+- Removed support for 'showDetails handler'. You need to implement showing details of a node separately like shown in [netvis server example project](https://jschirrmacher.github.io/netvis-server/).
+- Removed support for separate parameters for Network constructor - use options structure instead.
+- Support for [RefLinks](https://github.com/jschirrmacher/netvis/wiki/RefLinks).
+
 ## V5.3
 - Network constructor now accepts an `options` structure as a single parameter. Separate parameters are deprecated now and leave an information in the console.
 - Calculation of node distances works with bi-directional links
