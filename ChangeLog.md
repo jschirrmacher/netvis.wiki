@@ -2,7 +2,23 @@
 
 ## V6.0 (Currently in Alpha - use branch to test)
 - Removed support for separate parameters for Network constructor - use options structure instead.
+
+## V5.7
 - Support for [RefLinks](https://github.com/jschirrmacher/netvis/wiki/RefLinks).
+
+## V5.6
+- Can pass options to fetch now with 'fetchOptions'
+
+## V5.5
+- Added new functions to update and scale to nodes.
+- Moved node rendering code to separate class `NodeRenderer` to make it easier to overwrite it.
+- All classes are in global namespace now.
+
+## V5.4
+- New option `suppressImagesAboveLevel` for Network to hide background images of nodes which are 'far away'.
+- Fixed: works with data structures which doesn't have `links` in the node.
+- Fixed: addNode() handles links of the new node now.
+- Added a lot of tests.
 
 ## V5.3
 - Network constructor now accepts an `options` structure as a single parameter. Separate parameters are deprecated now and leave an information in the console.
