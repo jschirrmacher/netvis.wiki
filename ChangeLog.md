@@ -3,6 +3,10 @@
 ## V6.0 (Currently in Alpha - use branch to test)
 - Removed support for separate parameters for Network constructor - use options structure instead.
 
+## V5.9
+- New handler `prepareLink` to prepare links, for example to define a `distance`
+- NodeRenderer uses `radius` for circular nodes and `width` and `height` for rectangular ones. but defaults to the previous values if not specified.
+
 ## V5.8
 - New handlers `clickOnNode` and `clickOnRefLink` which default to `showDetails` and `toggleNodes` but can be overwritten to handle these events different.
 - Fixed: `toggleNode()` doesn't fail when a link type is set but not an array.
