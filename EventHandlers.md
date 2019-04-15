@@ -8,6 +8,7 @@ These are the possible events:
 
 - `initialized` - Is called when the diagram is initialized
 - `prepare` - Is called after data is loaded. It gets this data as parameter and should return data in the same form, but it can modify the data, for example make some of the nodes visible.
+- `prepareLink` - Is called for each link created with the data of the link: `{id, source, target}` which can be extended here and should be returned
 - `nameRequired` - The user is required to enter or select a node name. This
   event is sent, if a new connection is to be created. The handler should
   open a dialog and return a Promise which receives the entered node name.
